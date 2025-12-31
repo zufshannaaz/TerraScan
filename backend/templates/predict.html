@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soil Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>🔍 Soil Prediction System</h1>
+
+    <form id="uploadForm" class="upload-form">
+        <input type="file" id="imageInput" accept="image/*" required>
+        <button id="uploadBtn" class="btn btn-success">Upload & Predict</button>
+        <div id="loader" style="display:none;">⏳</div>
+        <p id="statusMsg"></p>
+    </form>
+
+    <!-- prediction result -->
+    <div id="resultSection" style="display:none;">
+        <h2>Prediction Result</h2>
+        <div id="predictionText"></div>
+
+        <!-- graph -->
+        <canvas id="parameterChart"></canvas>
+
+        <!-- suggestions -->
+        <div id="tipsSection"></div>
+
+        <button id="downloadReport" class="btn btn-success">Download Report</button>
+        <button id="viewRecent" class="btn btn-outline-primary">View Recent</button>
+        <button id="predictNewBtn" class="btn btn-outline-secondary">Predict New</button>
+    </div>
+
+</div>
+
+<script src="/static/script.js">
+  window.addEventListener("DOMContentLoaded", () => {
+        if (window.restoreLastPrediction) {
+            window.restoreLastPrediction();
+        }
+    });
+</script>
+</body>
+</html>

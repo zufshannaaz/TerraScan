@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>TerraScan Usability Survey</title></head>
+  <body style="font-family: Arial; max-width:600px; margin:20px;">
+    <h2>TerraScan Usability Survey</h2>
+    <form action="/submit_survey" method="post">
+      <label>Role:
+        <select name="role">
+          <option>teacher</option>
+          <option>farmer</option>
+          <option>student</option>
+        </select>
+      </label><br><br>
+
+      <label>Ease of use (1=poor,5=excellent):</label><br>
+      <input name="ease_of_use" type="number" min="1" max="5" value="5"><br><br>
+
+      <label>Clarity of Soil Health Report (1-5):</label><br>
+      <input name="clarity" type="number" min="1" max="5" value="5"><br><br>
+
+      <label>Confidence in Recommendations (1-5):</label><br>
+      <input name="confidence" type="number" min="1" max="5" value="4"><br><br>
+
+      <label>Would you recommend this tool? (1-5):</label><br>
+      <input name="recommend" type="number" min="1" max="5" value="5"><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p>After collecting responses from teachers / farmers you can view the aggregated report <a href="/survey_report">here</a>.</p>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+taluk_id,soil_type,image_path,label
+1,Red Soil,soil_images/mandya_01.jpg,8
+2,Red Loamy Soil,soil_images/maddur_02.jpg,5
+3,Black Soil,soil_images/malavalli_03.jpg,1
+4,Red Soil,soil_images/pandavapura_04.jpg,8
+5,Red Sandy Loam,soil_images/srirangapattana_05.jpg,6
+6,Red Sandy Loam,soil_images/nagamangala_06.jpg,6
+7,Black Soil,soil_images/krishnarajpet_07.jpg,1
+8,Red Soil,soil_images/anekal_08.jpg,8
+9,Lateritic Gravelly Soil,soil_images/benagaluru_east_09.jpg,2
+10,Lateritic Soil,soil_images/bengaluru_north_10.jpg,3
+11,Red Sandy Loam,soil_images/benagaluru_south_11.jpg,6
+12,Black Soil,soil_images/davanagere_12.jpg,1
+13,Black Soil,soil_images/harihar_13.jpg,1
+14,Black Soil,soil_images/jagaluru_14.jpg,1
+15,Black Soil,soil_images/honnali_15.jpg,1
+16,Black Soil,soil_images/channagiri_16.jpg,1
+17,Red Soil,soil_images/chikamagaluru_17.jpg,8
+18,Black Soil,soil_images/kadur_18.jpg,1
+19,Black Soil,soil_images/koppa_19.jpg,1
+20,Lateritic Soil,soil_images/mudigere_20.jpg,3
+21,Lateritic Soil,soil_images/narasimharajapura_21.jpg,3
+22,Lateritic Soil,soil_images/sringeri_22.jpg,3
+23,Black Soil,soil_images/tarikere_23.jpg,1
+24,Lateritic Soil,soil_images/heggadadevanakote_24.jpg,3
+25,Red Sandy Loam,soil_images/hunsur_25.jpg,6
+26,Black Soil,soil_images/k.r.nagar_26.jpg,1
+27,Red Sandy Loam,soil_images/mysore_27.jpg,6
+28,Black Soil,soil_images/nanjangud_28.jpg,1
+29,Red Loamy Soil,soil_images/piriyapatna_29.jpg,5
+30,Alluvial Soil,soil_images/t._narsipur_30.jpg,0
+31,Black Soil,soil_images/bhadravathi_31.jpg,1
+32,Lateritic Soil,soil_images/hosanagar_32.jpg,3
+33,Lateritic Soil,soil_images/sagara_33.jpg,3
+34,Black Soil,soil_images/shikaripura_34.jpg,1
+35,Black Soil,soil_images/shivamogga_35.jpg,1
+36,Red Sandy Soil,soil_images/soraba_36.jpg,7
+37,Lateritic Soil,soil_images/thirthahalli_37.jpg,3
+38,Red Loamy Soil,soil_images/chiknayakanahalli_38.jpg,5
+39,Black Soil,soil_images/gubbi_39.jpg,1
+40,Red Sandy Soil,soil_images/koratagere_40.jpg,7
+41,Red Loamy Soil,soil_images/kunigal_41.jpg,5
+42,Red Gravelly Soil,soil_images/madhugiri_42.jpg,4
+43,Red Sandy Soil,soil_images/pavagada_43.jpg,7
+44,Red Loamy Soil,soil_images/sira_44.jpg,5
+45,Black Soil,soil_images/tiptur_45.jpg,1
+46,Red Loamy Soil,soil_images/tumakuru_46.jpg,5
+47,Red Loamy Soil,soil_images/turuvekere_47.jpg,5

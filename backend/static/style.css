@@ -1,0 +1,144 @@
+/* Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f9f6;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Header */
+h1, h2, h4 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+/* Card Styling */
+.card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Buttons */
+.btn {
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: #4caf50;
+  border: none;
+}
+
+.btn-outline-primary {
+  border-color: #2e7d32;
+  color: #2e7d32;
+}
+
+.btn-outline-primary:hover {
+  background-color: #2e7d32;
+  color: #fff;
+}
+
+.btn-outline-secondary {
+  border-color: #777;
+  color: #777;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #777;
+  color: #fff;
+}
+
+/* Upload Form */
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* Loader */
+#loader {
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+
+/* Result Section */
+#resultSection {
+  margin-top: 2rem;
+  background-color: #e8f5e9;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+/* Tips Section */
+#tipsSection {
+  margin-top: 1.5rem;
+}
+
+#tipsSection h5 {
+  color: #388e3c;
+}
+
+#tipsSection ul {
+  text-align: left;
+  padding-left: 1.2rem;
+}
+
+/* Recent Results */
+.recent-row {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recent-row strong {
+  color: #2e7d32;
+}
+
+/* Chart Canvas */
+canvas {
+  margin-top: 1rem;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card, .recent-row, #resultSection {
+    padding: 1rem;
+  }
+
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+  }
+}

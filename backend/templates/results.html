@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recent Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+    <h1>📑 Recent Results</h1>
+
+    <div id="resultsList"></div>
+
+    <button class="btn btn-outline-primary" onclick="window.location.href='/predict_page'">Back</button>
+</div>
+
+<script>
+    const listDiv = document.getElementById("resultsList");
+
+    const all = JSON.parse(localStorage.getItem("soilResults") || "[]");
+
+    const last5 = all.slice(-5).reverse();
+
+    if(last5.length === 0){
+        listDiv.innerHTML = "<p>No previous test results found.</p>";
+    } else {
+        last5.forEach(r => {
+            listDiv.innerHTML += `
+                <div class="recent-row">
+                    <strong>${r.soil_type}</strong>
+                    <span>${r.date}</span>
+                </div>
+            `;
+        });
+    }
+</script>
+
+</body>
+</html>
